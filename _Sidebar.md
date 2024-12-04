@@ -7,7 +7,6 @@
       </td>
     </tr>
   </table>
-  <br/>
   <a href="https://github.com/odiador/odiador/wiki/Aboutme">
     <img width=500 src="https://github.com/user-attachments/assets/0bd1cb29-3921-4bad-9419-0c07e022d273" alt="Aboutme"/>
   </a>
@@ -23,6 +22,8 @@
   <a href="https://odiador.github.io/odiador">
     <img width=500 src="https://github.com/user-attachments/assets/1c598365-6429-4a38-acf1-7c9767518c9a" alt="Portfolio"/>
   </a>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,react,ts,css" />
   <br/>
   <a href="https://github.com/odiador/odiador/wiki/Stack">
     <img width=500 src="https://github.com/user-attachments/assets/04310f28-e678-4e0c-b31a-82168b0b4c56" alt="Featured Projects"/>
