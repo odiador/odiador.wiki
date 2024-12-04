@@ -1,6 +1,8 @@
+<div align="center">
 <a href="https://github.com/odiador/odiador/wiki/Aboutme">
   <img width=500 src="https://github.com/user-attachments/assets/0bd1cb29-3921-4bad-9419-0c07e022d273" alt="Aboutme"/>
 </a>
+</div>
 
 - A programming lover
 - Always eager to innovate and bring creative solutions to life
