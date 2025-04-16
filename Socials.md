@@ -6,4 +6,7 @@
   <a href="https://www.linkedin.com/in/jamadorr">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
+  <a href="https://www.instagram.com/just.amador">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
 </div>
